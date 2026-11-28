@@ -1,0 +1,3 @@
+# Không đưa tệp nội bộ lên trang
+exclude:
+  - .github/

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xslab.live/sitemap.xml
