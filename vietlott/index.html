@@ -2275,12 +2275,12 @@ function lvRender(){
  if(!complete&&n.min<a&&sts.length)lvCd(a);else lvCdStop();
  $('lvSt').className='lvst '+cls;$('lvSt').querySelector('span').textContent=st;
  $('lvT').textContent=`Trực tiếp ${RLAB[reg]} · ${wd(n.date)}, ${vnDate(n.date)}`;
- $('lvS').textContent=LV.failed&&!items.some(x=>x.d)?'Trình duyệt không tải được mã nhúng của Minh Ngọc (bản trên Claude chặn script từ trang khác). Hãy mở bản GitHub của XS Lab, hoặc xem trực tiếp tại xoso.net.':
+ $('lvS').textContent=LV.failed&&!items.some(x=>x.d)?'Chưa tải được dữ liệu trực tiếp, trang đang thử lại.':
   phase==='live'&&!complete?`Bảng tự cập nhật khoảng 3 giây một lần đến khi đủ ${tot} giải. Giải mới về sẽ sáng lên.`:phase==='before'?(n.min>=480?`Bảng chờ kỳ quay ${RNAME[reg]} hôm nay lúc ${hm(a)}. Đến giờ quay, từng giải sẽ hiện ra ngay trên bảng này. Kết quả kỳ trước xem ở mục Kết quả.`:`${RNAME[reg]} quay lúc ${hm(a)}. Bảng dưới đây là kỳ gần nhất; từ 8 giờ sáng trang chuyển sang bảng chờ kỳ hôm nay.`):'Bảng dưới đây là kỳ gần nhất của các đài quay hôm nay.';
  $('lvProg').style.width=tot?Math.round(done/tot*100)+'%':'0';
  const last=items.map(x=>x.d&&x.d.at).filter(Boolean).sort().pop();
  $('lvTime').textContent=[todayAll||phase!=='before'?`Đã ra ${done}/${tot} giải`:'',last?`cập nhật lúc ${last}`:''].filter(Boolean).join(' · ');
- if(LV.failed&&!items.some(x=>x.d)){$('lvBoard').innerHTML=`<p class="note">Mở trang trực tiếp: <a href="https://www.xoso.net/xo-so-truc-tiep.html" rel="nofollow noopener" target="_blank" style="color:var(--red)">xoso.net/xo-so-truc-tiep.html</a></p>`;$('lvLoto').innerHTML='';return;}
+ if(LV.failed&&!items.some(x=>x.d)){$('lvBoard').innerHTML=`<p class="note">Chưa tải được dữ liệu trực tiếp, trang tự thử lại sau ít giây. Kết quả đầy đủ có ngay sau khi quay xong tại <a href="${XS_ROOT}">trang Kết quả</a>.</p>`;$('lvLoto').innerHTML='';return;}
  const DRAW=reg==='mb'?['g1','g2','g3','g4','g5','g6','g7','db']:['g8','g7','g6','g5','g4','g3','g2','g1','db'],LEN=reg==='mb'?{db:5,g1:5,g2:5,g3:5,g4:4,g5:4,g6:3,g7:2}:{db:6,g1:5,g2:5,g3:5,g4:5,g5:4,g6:4,g7:3,g8:2};
  const nextOf={},lastOf={};for(const x of items){const d=x.d,key=reg==='mb'?'mien-bac':x.s;if(!d||d.date!==n.date||phase!=='live'||d.done===d.tot)continue;let prev=null;
   outer:for(const g of DRAW){for(let i=0;i<d.pr[g].length;i++){if(!d.pr[g][i]){nextOf[key]=g+'|'+i;break outer;}prev=g+'|'+i;}}lastOf[key]=prev;if(d.rolling)nextOf[key]=d.rolling;}
