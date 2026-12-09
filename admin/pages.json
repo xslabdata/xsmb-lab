@@ -45,20 +45,20 @@
 {
 "path": "xsmb-30-ngay/",
 "loai": "Trang chính",
-"title": "XSMB 30 ngày – Sổ kết quả xổ số miền Bắc 30 ngày gần nhất",
-"desc": "XSMB 30 ngày: sổ kết quả xổ số miền Bắc 30 ngày gần nhất, giải đặc biệt và lô tô từng ngày, không quảng cáo. Thông tin chỉ mang tính chất tham khảo."
+"title": "XSMB 30 ngày gần đây – Kết quả xổ số miền Bắc 30 ngày gần nhất",
+"desc": "Kết quả XSMB 30 ngày gần đây nhất: đủ các giải và lô tô từng kỳ, cập nhật ngay sau mỗi kỳ quay, xem nhanh trên điện thoại, không quảng cáo. Thông tin chỉ mang tính chất tham khảo."
 },
 {
 "path": "xsmn-30-ngay/",
 "loai": "Trang chính",
-"title": "XSMN 30 ngày – Sổ kết quả xổ số miền Nam 30 ngày gần nhất",
-"desc": "XSMN 30 ngày: sổ kết quả xổ số miền Nam 30 ngày gần nhất theo từng đài, không quảng cáo. Thông tin chỉ mang tính chất tham khảo."
+"title": "XSMN 30 ngày gần đây – Kết quả xổ số miền Nam 30 ngày gần nhất",
+"desc": "Kết quả XSMN 30 ngày gần đây nhất: đủ các giải và lô tô từng kỳ, cập nhật ngay sau mỗi kỳ quay, xem nhanh trên điện thoại, không quảng cáo. Thông tin chỉ mang tính chất tham khảo."
 },
 {
 "path": "xsmt-30-ngay/",
 "loai": "Trang chính",
-"title": "XSMT 30 ngày – Sổ kết quả xổ số miền Trung 30 ngày gần nhất",
-"desc": "XSMT 30 ngày: sổ kết quả xổ số miền Trung 30 ngày gần nhất theo từng đài, không quảng cáo. Thông tin chỉ mang tính chất tham khảo."
+"title": "XSMT 30 ngày gần đây – Kết quả xổ số miền Trung 30 ngày gần nhất",
+"desc": "Kết quả XSMT 30 ngày gần đây nhất: đủ các giải và lô tô từng kỳ, cập nhật ngay sau mỗi kỳ quay, xem nhanh trên điện thoại, không quảng cáo. Thông tin chỉ mang tính chất tham khảo."
 },
 {
 "path": "xsmb-hom-qua/",
@@ -69,8 +69,8 @@
 {
 "path": "xsmb-90-ngay/",
 "loai": "Trang chính",
-"title": "XSMB 90 ngày – Sổ kết quả xổ số miền Bắc 90 ngày gần nhất",
-"desc": "XSMB 90 ngày: sổ kết quả xổ số miền Bắc khoảng 3 tháng gần nhất, giải Đặc biệt và lô tô từng kỳ, không quảng cáo. Thông tin chỉ mang tính chất tham khảo."
+"title": "XSMB 90 ngày gần nhất – Kết quả xổ số miền Bắc 90 ngày",
+"desc": "Xổ số miền Bắc 90 ngày gần nhất: kết quả từng kỳ trong khoảng 3 tháng, giải đặc biệt và lô tô, cập nhật ngay sau mỗi kỳ quay, không quảng cáo. Thông tin chỉ mang tính chất tham khảo."
 },
 {
 "path": "xsmn-hom-qua/",
@@ -81,8 +81,8 @@
 {
 "path": "xsmn-90-ngay/",
 "loai": "Trang chính",
-"title": "XSMN 90 ngày – Sổ kết quả xổ số miền Nam 90 ngày gần nhất",
-"desc": "XSMN 90 ngày: sổ kết quả xổ số miền Nam khoảng 3 tháng gần nhất, giải Đặc biệt và lô tô từng kỳ, không quảng cáo. Thông tin chỉ mang tính chất tham khảo."
+"title": "XSMN 90 ngày gần nhất – Kết quả xổ số miền Nam 90 ngày",
+"desc": "Xổ số miền Nam 90 ngày gần nhất: kết quả từng kỳ trong khoảng 3 tháng, giải đặc biệt và lô tô, cập nhật ngay sau mỗi kỳ quay, không quảng cáo. Thông tin chỉ mang tính chất tham khảo."
 },
 {
 "path": "xsmt-hom-qua/",
@@ -93,8 +93,8 @@
 {
 "path": "xsmt-90-ngay/",
 "loai": "Trang chính",
-"title": "XSMT 90 ngày – Sổ kết quả xổ số miền Trung 90 ngày gần nhất",
-"desc": "XSMT 90 ngày: sổ kết quả xổ số miền Trung khoảng 3 tháng gần nhất, giải Đặc biệt và lô tô từng kỳ, không quảng cáo. Thông tin chỉ mang tính chất tham khảo."
+"title": "XSMT 90 ngày gần nhất – Kết quả xổ số miền Trung 90 ngày",
+"desc": "Xổ số miền Trung 90 ngày gần nhất: kết quả từng kỳ trong khoảng 3 tháng, giải đặc biệt và lô tô, cập nhật ngay sau mỗi kỳ quay, không quảng cáo. Thông tin chỉ mang tính chất tham khảo."
 },
 {
 "path": "truc-tiep/",
@@ -771,8 +771,8 @@
 {
 "path": "thong-ke/tong-chan-le-dac-biet-xsmb/",
 "loai": "Trang thống kê, thông tin",
-"title": "Thống kê tổng, chẵn lẻ, to nhỏ giải đặc biệt XSMB",
-"desc": "Thống kê tổng 2 số cuối, chẵn lẻ và to nhỏ của giải đặc biệt XSMB 100 kỳ gần nhất, số kỳ chưa về của từng tổng, đến 09/12/2026. Không quảng cáo."
+"title": "Thống kê tổng chẵn lẻ giải đặc biệt XSMB – tổng, chẵn lẻ, to nhỏ",
+"desc": "Thống kê tổng chẵn lẻ giải đặc biệt XSMB 100 kỳ gần nhất: tổng 2 số cuối, chẵn lẻ, to nhỏ và số kỳ chưa về của từng tổng, đến 09/12/2026. Chỉ thống kê kỳ đã quay, không quảng cáo."
 },
 {
 "path": "thuat-ngu/",
