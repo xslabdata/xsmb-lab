@@ -1338,7 +1338,7 @@ function countsOf(two){const c=new Uint8Array(100);for(let j=0;j+1<two.length;j+
 const idle=f=>('requestIdleCallback' in window)?requestIdleCallback(f,{timeout:1200}):setTimeout(f,150);
 function renderHome(){
  if(h3On()){renderHome3();idle(()=>{renderBoard();renderBook();renderHighlights();});}else{renderBoard();renderBook();renderHighlights();}
- const t=N-1,wi=R.region==='mb'?0:1,f=freq(t,S.W[wi]);let hk=0,gk=0;for(let k=1;k<100;k++){if(f[k]>f[hk])hk=k;if(ganA[t*100+k]>ganA[t*100+gk])gk=k;}
+ const t=N-1,wi=R.region==='mb'?((typeof PG!=='undefined'&&PG&&PG.book>=90)?1:0):1,f=freq(t,S.W[wi]);let hk=0,gk=0;   // trang 90 ngày XSMB: ô 'về nhiều nhất' tính theo 90 ngàyfor(let k=1;k<100;k++){if(f[k]>f[hk])hk=k;if(ganA[t*100+k]>ganA[t*100+gk])gk=k;}
  $('ovKpis').innerHTML=[[fmt(P),`xác suất một số về trong một kỳ (${M} giải)`],[pad(hk),`về nhiều nhất ${S.WL[wi]} qua (${f[hk]} lần)`],[pad(gk),`đang gan lâu nhất (${ganA[t*100+gk]} kỳ chưa về)`],[vn(N),`kỳ trong dữ liệu ${where()} (${dates[0].slice(0,4)}–${dates[N-1].slice(0,4)})`]].map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');renderMyTix();}
 /* ---------- trang chủ: 3 miền xếp chồng ---------- */
 const H3={f:{},t:null,day:null,dc:{}},CAL={r:null,y:0,m:0},RSL={mb:'xsmb',mn:'xsmn',mt:'xsmt'};
