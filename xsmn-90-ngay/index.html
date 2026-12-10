@@ -1312,8 +1312,10 @@ function countsOf(two){const c=new Uint8Array(100);for(let j=0;j+1<two.length;j+
 const idle=f=>('requestIdleCallback' in window)?requestIdleCallback(f,{timeout:1200}):setTimeout(f,150);
 function renderHome(){
  if(h3On()){renderHome3();idle(()=>{renderBoard();renderBook();renderHighlights();});}else{renderBoard();renderBook();renderHighlights();}
- const t=N-1,wi=R.region==='mb'?((typeof PG!=='undefined'&&PG&&PG.book>=90)?1:0):1,f=freq(t,S.W[wi]);let hk=0,gk=0;/* trang 90 ngày XSMB: ô 'về nhiều nhất' tính theo 90 ngày */for(let k=1;k<100;k++){if(f[k]>f[hk])hk=k;if(ganA[t*100+k]>ganA[t*100+gk])gk=k;}
- $('ovKpis').innerHTML=[[fmt(P),`xác suất một số về trong một kỳ (${M} giải)`],[pad(hk),`về nhiều nhất ${S.WL[wi]} qua (${f[hk]} lần)`],[pad(gk),`đang gan lâu nhất (${ganA[t*100+gk]} kỳ chưa về)`],[vn(N),`kỳ trong dữ liệu ${where()} (${dates[0].slice(0,4)}–${dates[N-1].slice(0,4)})`]].map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');renderMyTix();}
+ const t=N-1,bk=(typeof PG!=='undefined'&&PG&&PG.book)||0;/* trang sổ 30/90 ngày: ô 'về nhiều nhất' tính đúng 30/90 ngày (miền Nam/Trung: số kỳ của đài trong khoảng đó) */
+ let wi=R.region==='mb'?0:1,ww=S.W[wi],wl=S.WL[wi]+' qua';if(bk){const lim=new Date(new Date(dates[t]+'T00:00:00Z').getTime()-bk*864e5).toISOString().slice(0,10);ww=0;for(let i=t;i>=0&&dates[i]>lim;i--)ww++;wl=`${bk} ngày qua`+(R.region==='mb'?'':` – ${ww} kỳ ${ST[R.st]}`);}
+ const f=freq(t,ww);let hk=0,gk=0;for(let k=1;k<100;k++){if(f[k]>f[hk])hk=k;if(ganA[t*100+k]>ganA[t*100+gk])gk=k;}
+ $('ovKpis').innerHTML=[[fmt(P),`xác suất một số về trong một kỳ (${M} giải)`],[pad(hk),`về nhiều nhất ${wl} (${f[hk]} lần)`],[pad(gk),`đang gan lâu nhất (${ganA[t*100+gk]} kỳ chưa về)`],[vn(N),`kỳ trong dữ liệu ${where()} (${dates[0].slice(0,4)}–${dates[N-1].slice(0,4)})`]].map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');renderMyTix();}
 /* ---------- trang chủ: 3 miền xếp chồng ---------- */
 const H3={f:{},t:null,day:null,dc:{}},CAL={r:null,y:0,m:0},RSL={mb:'xsmb',mn:'xsmn',mt:'xsmt'};
 function h3On(){return !PG&&curView()==='ket-qua';}
