@@ -406,7 +406,7 @@
 "path": "thong-ke/cau-bach-thu-xsmn/",
 "loai": "Trang thống kê, thông tin",
 "title": "Cầu bạch thủ XSMN 10/12/2026 – thống kê cầu bạch thủ miền Nam",
-"desc": "Cầu bạch thủ XSMN kỳ 10/12/2026 của Tây Ninh: thống kê cầu bạch thủ một chiều chạy dài nhất ở mỗi biên độ, đối chiếu kết quả 10 kỳ gần nhất của từng đài. Chỉ số liệu đã quay. Không quảng cáo."
+"desc": "Cầu bạch thủ XSMN kỳ 10/12/2026 của An Giang, Bình Thuận, Tây Ninh: thống kê cầu bạch thủ một chiều chạy dài nhất ở mỗi biên độ, đối chiếu kết quả 10 kỳ gần nhất của từng đài. Chỉ số liệu đã quay. Không quảng cáo."
 },
 {
 "path": "thong-ke/cau-bach-thu-xsmt/",
@@ -424,7 +424,7 @@
 "path": "thong-ke/cau-pascal-xsmn/",
 "loai": "Trang thống kê, thông tin",
 "title": "Cầu Pascal XSMN 10/12/2026 – thống kê cầu pascal miền Nam",
-"desc": "Cầu Pascal XSMN kỳ 10/12/2026 của Tây Ninh: thống kê cặp Pascal ghép từ giải Đặc biệt và giải Nhất, đối chiếu kết quả 10 kỳ gần nhất của từng đài. Chỉ số liệu đã quay. Không quảng cáo."
+"desc": "Cầu Pascal XSMN kỳ 10/12/2026 của An Giang, Bình Thuận, Tây Ninh: thống kê cặp Pascal ghép từ giải Đặc biệt và giải Nhất, đối chiếu kết quả 10 kỳ gần nhất của từng đài. Chỉ số liệu đã quay. Không quảng cáo."
 },
 {
 "path": "thong-ke/cau-pascal-xsmt/",
@@ -514,7 +514,7 @@
 "path": "thong-ke/lo-xien-xsmn/",
 "loai": "Trang thống kê, thông tin",
 "title": "Lô xiên XSMN 10/12/2026 – thống kê lô xiên miền Nam",
-"desc": "Lô xiên XSMN kỳ 10/12/2026 của Tây Ninh: thống kê xiên 2, xiên 3 ghép từ các cầu chạy dài nhất, đối chiếu kết quả 10 kỳ gần nhất của từng đài. Chỉ số liệu đã quay. Không quảng cáo."
+"desc": "Lô xiên XSMN kỳ 10/12/2026 của An Giang, Bình Thuận, Tây Ninh: thống kê xiên 2, xiên 3 ghép từ các cầu chạy dài nhất, đối chiếu kết quả 10 kỳ gần nhất của từng đài. Chỉ số liệu đã quay. Không quảng cáo."
 },
 {
 "path": "thong-ke/lo-xien-xsmt/",
@@ -537,8 +537,8 @@
 {
 "path": "thong-ke/soi-cau-an-giang/",
 "loai": "Trang thống kê, thông tin",
-"title": "Soi cầu An Giang (XSAG) 03/12/2026 – thống kê cầu lô xổ số An Giang",
-"desc": "Thống kê cầu xổ số An Giang (XSAG) kỳ 03/12/2026: cầu Pascal, cầu nhiều nháy, lô xiên, cầu bạch thủ đối chiếu với kết quả thật. Chỉ số liệu đã quay. Không quảng cáo."
+"title": "Soi cầu An Giang (XSAG) 10/12/2026 – thống kê cầu lô xổ số An Giang",
+"desc": "Thống kê cầu xổ số An Giang (XSAG) kỳ 10/12/2026: cầu Pascal, cầu nhiều nháy, lô xiên, cầu bạch thủ đối chiếu với kết quả thật. Chỉ số liệu đã quay. Không quảng cáo."
 },
 {
 "path": "thong-ke/soi-cau-bac-lieu/",
@@ -573,8 +573,8 @@
 {
 "path": "thong-ke/soi-cau-binh-thuan/",
 "loai": "Trang thống kê, thông tin",
-"title": "Soi cầu Bình Thuận (XSBTH) 03/12/2026 – thống kê cầu lô xổ số Bình Thuận",
-"desc": "Thống kê cầu xổ số Bình Thuận (XSBTH) kỳ 03/12/2026: cầu Pascal, cầu nhiều nháy, lô xiên, cầu bạch thủ đối chiếu với kết quả thật. Chỉ số liệu đã quay. Không quảng cáo."
+"title": "Soi cầu Bình Thuận (XSBTH) 10/12/2026 – thống kê cầu lô xổ số Bình Thuận",
+"desc": "Thống kê cầu xổ số Bình Thuận (XSBTH) kỳ 10/12/2026: cầu Pascal, cầu nhiều nháy, lô xiên, cầu bạch thủ đối chiếu với kết quả thật. Chỉ số liệu đã quay. Không quảng cáo."
 },
 {
 "path": "thong-ke/soi-cau-ca-mau/",
@@ -754,7 +754,7 @@
 "path": "thong-ke/soi-cau-xsmn/",
 "loai": "Trang thống kê, thông tin",
 "title": "Soi cầu XSMN 10/12/2026 – thống kê cầu lô miền Nam, đối chiếu kết quả",
-"desc": "Thống kê cầu XSMN kỳ 10/12/2026 của Tây Ninh: cầu Pascal, cầu bạch thủ đối chiếu với kết quả thật. Chỉ số liệu đã quay. Không quảng cáo."
+"desc": "Thống kê cầu XSMN kỳ 10/12/2026 của An Giang, Bình Thuận, Tây Ninh: cầu Pascal, cầu bạch thủ đối chiếu với kết quả thật. Chỉ số liệu đã quay. Không quảng cáo."
 },
 {
 "path": "thong-ke/soi-cau-xsmt/",
